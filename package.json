@@ -1,0 +1,17 @@
+{
+  "name": "claude-agent-tutorials",
+  "version": "1.0.0",
+  "description": "Learn the Claude Agent SDK through hands-on projects",
+  "type": "module",
+  "scripts": {
+    "01": "npx tsx 01-hello-agent/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-code": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
